@@ -8,6 +8,142 @@
     "width": 1920,
     "height": 1080
   },
+  "characters": [
+    {
+      "id": "aoi",
+      "displayName": "琴葉葵",
+      "assets": {
+        "base": "/characters/aoi/base.png",
+        "eyes": {
+          "open": "/characters/aoi/eyes_open.png",
+          "half": "/characters/aoi/eyes_half.png",
+          "blink": "/characters/aoi/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/aoi/mouth_close.png",
+          "small": "/characters/aoi/mouth_small.png",
+          "open": "/characters/aoi/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/aoi/happy_eyes_open.png",
+              "blink": "/characters/aoi/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/aoi/happy_mouth_close.png",
+              "open": "/characters/aoi/happy_mouth_open.png"
+            }
+          },
+          "thinking": {
+            "eyes": {
+              "open": "/characters/aoi/thinking_eyes_open.png",
+              "blink": "/characters/aoi/thinking_eyes_blink.png"
+            }
+          },
+          "surprised": {
+            "eyes": {
+              "open": "/characters/aoi/surprised_eyes_open.png",
+              "blink": "/characters/aoi/surprised_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomLeft",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1.0,
+          "smoothingFrames": 8
+        }
+      }
+    },
+    {
+      "id": "akane",
+      "displayName": "琴葉茜",
+      "assets": {
+        "base": "/characters/akane/base.png",
+        "eyes": {
+          "open": "/characters/akane/eyes_open.png",
+          "half": "/characters/akane/eyes_half.png",
+          "blink": "/characters/akane/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/akane/mouth_close.png",
+          "small": "/characters/akane/mouth_small.png",
+          "open": "/characters/akane/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/akane/happy_eyes_open.png",
+              "blink": "/characters/akane/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/akane/happy_mouth_close.png",
+              "open": "/characters/akane/happy_mouth_open.png"
+            }
+          },
+          "smug": {
+            "eyes": {
+              "open": "/characters/akane/smug_eyes_open.png",
+              "blink": "/characters/akane/smug_eyes_blink.png"
+            }
+          },
+          "surprised": {
+            "eyes": {
+              "open": "/characters/akane/surprised_eyes_open.png",
+              "blink": "/characters/akane/surprised_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomRight",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1.0,
+          "smoothingFrames": 8
+        }
+      }
+    }
+  ],
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3,
+    "subtitle": "〜効率的なAI活用のために〜"
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 4,
+    "text": "ご視聴ありがとうございました！"
+  },
   "style": {
     "backgroundColor": "#1a1a2e",
     "subtitle": {
@@ -32,85 +168,71 @@
       "id": "001",
       "speaker": "aoi",
       "text": "今日はAIエージェントを分業させると何が嬉しいかを解説します。",
-      "audio": "/audio/001/001_aoi_001.wav",
-      "durationInSeconds": 5.2
+      "durationInSeconds": 5.0,
+      "expression": { "aoi": "neutral", "akane": "neutral" }
     },
     {
       "id": "002",
       "speaker": "akane",
       "text": "結論から言うと、品質とスピードが両立しやすくなるんや！",
-      "audio": "/audio/001/001_akane_002.wav",
-      "durationInSeconds": 4.5
+      "durationInSeconds": 4.5,
+      "expression": { "akane": "happy" }
     },
     {
       "id": "003",
       "speaker": "aoi",
       "text": "まず、分業の一番のメリットは専門性を活かせることですね。",
-      "audio": "/audio/001/001_aoi_003.wav",
-      "durationInSeconds": 4.7
+      "durationInSeconds": 4.5,
+      "expression": { "aoi": "thinking" }
     },
     {
       "id": "004",
       "speaker": "akane",
       "text": "そうそう！一人で全部やろうとすると中途半端になりがちやけど、得意分野に集中できるんや。",
-      "audio": "/audio/001/001_akane_004.wav",
-      "durationInSeconds": 7.2
+      "durationInSeconds": 6.0,
+      "expression": { "akane": "smug" }
     },
     {
       "id": "005",
       "speaker": "aoi",
       "text": "例えば、リサーチ担当、執筆担当、レビュー担当と分けると、それぞれが深掘りできます。",
-      "audio": "/audio/001/001_aoi_005.wav",
-      "durationInSeconds": 6.8
+      "durationInSeconds": 6.0,
+      "expression": { "aoi": "neutral", "akane": "neutral" }
     },
     {
       "id": "006",
       "speaker": "akane",
       "text": "しかも並列で動けるから、時間も短縮できるで！",
-      "audio": "/audio/001/001_akane_006.wav",
-      "durationInSeconds": 3.7
+      "durationInSeconds": 3.5,
+      "expression": { "akane": "happy" }
     },
     {
       "id": "007",
       "speaker": "aoi",
       "text": "実践する際のポイントは、役割を明確に定義することです。",
-      "audio": "/audio/001/001_aoi_007.wav",
-      "durationInSeconds": 4.5
+      "durationInSeconds": 4.5,
+      "expression": { "aoi": "neutral" }
     },
     {
       "id": "008",
       "speaker": "akane",
       "text": "あいまいやと、どっちがやるんか分からへんくなるからな。",
-      "audio": "/audio/001/001_akane_008.wav",
-      "durationInSeconds": 4.5
+      "durationInSeconds": 4.0,
+      "expression": { "akane": "surprised" }
     },
     {
       "id": "009",
       "speaker": "aoi",
-      "text": "あとは、エージェント間の情報共有の仕組みも大切ですね。",
-      "audio": "/audio/001/001_aoi_009.wav",
-      "durationInSeconds": 4.5
+      "text": "今日のまとめです。AIエージェントを分業させると、品質向上と効率化が同時に実現できます。",
+      "durationInSeconds": 6.0,
+      "expression": { "aoi": "happy", "akane": "happy" }
     },
     {
       "id": "010",
       "speaker": "akane",
-      "text": "JSONとかMarkdownでやり取りするのがおすすめやで！",
-      "audio": "/audio/001/001_akane_010.wav",
-      "durationInSeconds": 5
-    },
-    {
-      "id": "011",
-      "speaker": "aoi",
-      "text": "今日のまとめです。AIエージェントを分業させると、品質向上と効率化が同時に実現できます。",
-      "audio": "/audio/001/001_aoi_011.wav",
-      "durationInSeconds": 7.3
-    },
-    {
-      "id": "012",
-      "speaker": "akane",
       "text": "みんなもぜひ試してみてな！",
-      "audio": "/audio/001/001_akane_012.wav",
-      "durationInSeconds": 2.2
+      "durationInSeconds": 2.5,
+      "expression": { "akane": "happy", "aoi": "happy" }
     }
   ]
 }
