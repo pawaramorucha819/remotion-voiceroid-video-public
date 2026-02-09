@@ -1,0 +1,238 @@
+{
+  "name": "SIer解説・掛け合い",
+  "description": "琴葉姉妹を使ったSIer向け解説動画テンプレート。明るい背景、ラノベPOPフォント、表情差分対応、スライドイン演出付き",
+  "meta": {
+    "episodeId": "{{episodeId}}",
+    "title": "{{title}}"
+  },
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 30,
+  "transitions": {
+    "defaultLine": {
+      "type": "fadeIn",
+      "durationSeconds": 0.3,
+      "easing": "easeOut"
+    },
+    "defaultSceneImage": {
+      "type": "zoomIn",
+      "durationSeconds": 0.5,
+      "easing": "easeOut"
+    }
+  },
+  "style": {
+    "backgroundColor": "#fff4db",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 0,
+      "paddingTop": 0,
+      "maxWidth": "80%",
+      "backgroundColor": "rgba(0, 0, 0, 0.7)",
+      "paddingVertical": 20,
+      "paddingHorizontal": 20,
+      "borderRadius": 50,
+      "fontFamily": "'ラノベPOP v2', sans-serif",
+      "fontSize": 44,
+      "textColor": "#FFFFFF",
+      "lineHeight": 1.4,
+      "showSpeakerName": true,
+      "speakerFontSize": 24,
+      "speakerMarginBottom": 10
+    }
+  },
+  "characters": [
+    {
+      "id": "aoi",
+      "displayName": "琴葉葵",
+      "assets": {
+        "base": "/characters/aoi/base.png",
+        "eyes": {
+          "open": "/characters/aoi/eyes_open.png",
+          "half": "/characters/aoi/eyes_half.png",
+          "blink": "/characters/aoi/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/aoi/mouth_close.png",
+          "small": "/characters/aoi/mouth_small.png",
+          "open": "/characters/aoi/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/aoi/happy_eyes_open.png",
+              "blink": "/characters/aoi/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/aoi/happy_mouth_close.png",
+              "open": "/characters/aoi/happy_mouth_open.png"
+            }
+          },
+          "thinking": {
+            "eyes": {
+              "open": "/characters/aoi/thinking_eyes_open.png",
+              "blink": "/characters/aoi/thinking_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomLeft",
+        "x": -200,
+        "y": -200,
+        "scale": 2.5,
+        "zIndex": 6
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2,
+          "intervalMaxSec": 5,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1,
+          "openThreshold": 0.5,
+          "smallThreshold": 0.2,
+          "smoothingFrames": 6
+        }
+      }
+    },
+    {
+      "id": "akane",
+      "displayName": "琴葉茜",
+      "assets": {
+        "base": "/characters/akane/base.png",
+        "eyes": {
+          "open": "/characters/akane/eyes_open.png",
+          "half": "/characters/akane/eyes_half.png",
+          "blink": "/characters/akane/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/akane/mouth_close.png",
+          "small": "/characters/akane/mouth_small.png",
+          "open": "/characters/akane/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/akane/happy_eyes_open.png",
+              "blink": "/characters/akane/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/akane/happy_mouth_close.png",
+              "open": "/characters/akane/happy_mouth_open.png"
+            }
+          },
+          "smug": {
+            "eyes": {
+              "open": "/characters/akane/smug_eyes_open.png",
+              "blink": "/characters/akane/smug_eyes_blink.png"
+            }
+          },
+          "thinking": {
+            "eyes": {
+              "open": "/characters/akane/thinking_eyes_open.png",
+              "blink": "/characters/akane/thinking_eyes_blink.png"
+            }
+          },
+          "surprised": {
+            "eyes": {
+              "open": "/characters/akane/surprised_eyes_open.png",
+              "blink": "/characters/akane/surprised_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomRight",
+        "x": -200,
+        "y": -200,
+        "scale": 2.5,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2,
+          "intervalMaxSec": 5,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1,
+          "openThreshold": 0.5,
+          "smallThreshold": 0.2,
+          "smoothingFrames": 6
+        }
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "akane-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "akane"
+      },
+      "timing": {
+        "startLineId": "001",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": 200,
+          "to": -200,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150,
+            "mass": 0.8
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    {
+      "id": "aoi-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "aoi"
+      },
+      "timing": {
+        "startLineId": "002",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": -600,
+          "to": -200,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150,
+            "mass": 0.8
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    }
+  ],
+  "lines": []
+}

@@ -1,0 +1,70 @@
+{
+  "name": "スライドイン",
+  "description": "キャラクター登場用のスライドインアニメーション",
+  "variables": {
+    "leftCharacterId": "左側キャラクターのID",
+    "rightCharacterId": "右側キャラクターのID",
+    "leftStartLineId": "左側キャラクター登場セリフID",
+    "rightStartLineId": "右側キャラクター登場セリフID"
+  },
+  "animations": [
+    {
+      "id": "left-character-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "{{leftCharacterId}}"
+      },
+      "timing": {
+        "startLineId": "{{leftStartLineId}}",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": -600,
+          "to": 140,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    {
+      "id": "right-character-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "{{rightCharacterId}}"
+      },
+      "timing": {
+        "startLineId": "{{rightStartLineId}}",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": 600,
+          "to": -140,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    }
+  ]
+}

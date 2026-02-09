@@ -1,0 +1,32 @@
+{
+  "name": "デフォルト",
+  "description": "標準的なダークテーマのスタイル設定",
+  "style": {
+    "backgroundColor": "#1a1a2e",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 100,
+      "maxWidth": "80%",
+      "backgroundColor": "rgba(0, 0, 0, 0.7)",
+      "paddingVertical": 20,
+      "paddingHorizontal": 40,
+      "borderRadius": 10,
+      "fontFamily": "'Noto Sans JP', sans-serif",
+      "fontSize": 36,
+      "textColor": "#FFFFFF",
+      "lineHeight": 1.4,
+      "showSpeakerName": true,
+      "speakerFontSize": 24,
+      "speakerMarginBottom": 10
+    }
+  },
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 3,
+    "text": "ご視聴ありがとうございました"
+  }
+}

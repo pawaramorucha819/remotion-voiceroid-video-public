@@ -1,0 +1,83 @@
+{
+  "name": "画像エフェクト",
+  "description": "画像表示用のアニメーションパターン集",
+  "variables": {
+    "targetIndex": "対象のsceneImageインデックス",
+    "startLineId": "アニメーション開始セリフID"
+  },
+  "presets": {
+    "fadeIn": {
+      "id": "image-fade-in",
+      "target": {
+        "type": "sceneImage",
+        "sceneImageIndex": "{{targetIndex}}"
+      },
+      "timing": {
+        "startLineId": "{{startLineId}}",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    "zoomIn": {
+      "id": "image-zoom-in",
+      "target": {
+        "type": "sceneImage",
+        "sceneImageIndex": "{{targetIndex}}"
+      },
+      "timing": {
+        "startLineId": "{{startLineId}}",
+        "durationInSeconds": 0.8
+      },
+      "properties": [
+        {
+          "property": "scale",
+          "from": 0.5,
+          "to": 1.0,
+          "easing": "easeOut"
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeIn"
+        }
+      ]
+    },
+    "popIn": {
+      "id": "image-pop-in",
+      "target": {
+        "type": "sceneImage",
+        "sceneImageIndex": "{{targetIndex}}"
+      },
+      "timing": {
+        "startLineId": "{{startLineId}}",
+        "durationInSeconds": 0.4
+      },
+      "properties": [
+        {
+          "property": "scale",
+          "from": 0.3,
+          "to": 1.0,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 60,
+            "stiffness": 200
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    }
+  }
+}

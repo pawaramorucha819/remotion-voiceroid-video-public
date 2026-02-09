@@ -1,0 +1,38 @@
+{
+  "name": "testremotionproject",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "ep": "npx ts-node --compilerOptions {\\\"module\\\":\\\"CommonJS\\\"} scripts/episode-cli.ts",
+    "dev": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts Episode out/episode.mp4",
+    "generate": "npx ts-node --compilerOptions {\\\"module\\\":\\\"CommonJS\\\"} scripts/md-to-episode.ts",
+    "template": "npx ts-node --compilerOptions {\\\"module\\\":\\\"CommonJS\\\"} scripts/template-cli.ts",
+    "batch": "npx ts-node --compilerOptions {\\\"module\\\":\\\"CommonJS\\\"} scripts/batch-render.ts",
+    "sync-episode": "node scripts/sync-episode.js",
+    "apply-expressions": "node scripts/apply-expressions.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@remotion/cli": "^4.0.407",
+    "@remotion/media-utils": "^4.0.407",
+    "@types/react": "^19.2.8",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "remotion": "^4.0.407",
+    "typescript": "^5.9.3",
+    "zod": "^3.22.3"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.1",
+    "@types/node": "^25.0.9",
+    "jsdom": "^27.4.0",
+    "ts-node": "^10.9.2",
+    "vitest": "^4.0.17"
+  }
+}

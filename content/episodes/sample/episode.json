@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "episodeId": "sample",
+    "title": "AIエージェント分業のすすめ"
+  },
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "lines": [
+    {
+      "id": "001",
+      "speaker": "aoi",
+      "text": "こんにちは！今日はAIエージェントの分業について解説します。",
+      "audio": "/audio/sample/sample_aoi_001.wav",
+      "durationInSeconds": 5
+    },
+    {
+      "id": "002",
+      "speaker": "akane",
+      "text": "分業させると、めっちゃ効率上がるんやで！",
+      "audio": "/audio/sample/sample_akane_002.wav",
+      "durationInSeconds": 3.3
+    },
+    {
+      "id": "003",
+      "speaker": "aoi",
+      "text": "まず、分業の一番のメリットは専門性を活かせることですね。",
+      "audio": "/audio/sample/sample_aoi_003.wav",
+      "durationInSeconds": 4.7,
+      "image": {
+        "src": "/images/sample/merit1.png",
+        "position": "right"
+      }
+    },
+    {
+      "id": "004",
+      "speaker": "akane",
+      "text": "そうそう！一人で全部やろうとすると中途半端になりがちやけど、得意分野に集中できるんや。",
+      "audio": "/audio/sample/sample_akane_004.wav",
+      "durationInSeconds": 7.2
+    },
+    {
+      "id": "005",
+      "speaker": "aoi",
+      "text": "この図を見てください。リサーチ担当、執筆担当、レビュー担当と分けています。",
+      "audio": "/audio/sample/sample_aoi_005.wav",
+      "durationInSeconds": 6.2
+    },
+    {
+      "id": "006",
+      "speaker": "akane",
+      "text": "なるほど、それぞれが専門分野に集中できるんやな。",
+      "audio": "/audio/sample/sample_akane_006.wav",
+      "durationInSeconds": 4
+    },
+    {
+      "id": "007",
+      "speaker": "aoi",
+      "text": "そうです。しかも並列で動けるので、時間も大幅に短縮できます。",
+      "audio": "/audio/sample/sample_aoi_007.wav",
+      "durationInSeconds": 5
+    },
+    {
+      "id": "008",
+      "speaker": "akane",
+      "text": "PDCAサイクルを回すのも大事やで！",
+      "audio": "/audio/sample/sample_akane_008.wav",
+      "durationInSeconds": 3,
+      "image": {
+        "src": "/images/sample/pdca.png",
+        "position": "center",
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "009",
+      "speaker": "aoi",
+      "text": "今日のまとめです。分業のポイントは3つでした。",
+      "audio": "/audio/sample/sample_aoi_009.wav",
+      "durationInSeconds": 3.8
+    },
+    {
+      "id": "010",
+      "speaker": "akane",
+      "text": "みんなも試してみてな！",
+      "audio": "/audio/sample/sample_akane_010.wav",
+      "durationInSeconds": 2
+    }
+  ],
+  "sceneImages": [
+    {
+      "src": "/images/sample/workflow.png",
+      "startLineId": "005",
+      "endLineId": "007",
+      "position": "center",
+      "scale": 1.2
+    }
+  ],
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3,
+    "subtitle": "〜効率的な開発のために〜"
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 4,
+    "text": "チャンネル登録・高評価よろしくお願いします！"
+  },
+  "style": {
+    "backgroundColor": "#2a2a4e",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 80,
+      "maxWidth": "85%",
+      "backgroundColor": "rgba(0, 0, 0, 0.75)",
+      "borderRadius": 12,
+      "fontFamily": "'Noto Sans JP', sans-serif",
+      "fontSize": 40,
+      "textColor": "#FFFFFF",
+      "showSpeakerName": true,
+      "speakerFontSize": 28
+    }
+  },
+  "animations": [
+    {
+      "id": "葵スライドイン",
+      "target": {
+        "type": "character",
+        "characterId": "aoi"
+      },
+      "timing": {
+        "startLineId": "001",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": -600,
+          "to": 200,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    {
+      "id": "茜スライドイン",
+      "target": {
+        "type": "character",
+        "characterId": "akane"
+      },
+      "timing": {
+        "startLineId": "002",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": 200,
+          "to": 200,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    {
+      "id": "ワークフロー表示",
+      "target": {
+        "type": "sceneImage",
+        "sceneImageIndex": 0
+      },
+      "timing": {
+        "startLineId": "003",
+        "durationInSeconds": 0.8
+      },
+      "properties": [
+        {
+          "property": "scale",
+          "from": 0.5,
+          "to": 1.2,
+          "easing": "easeOut"
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeIn"
+        }
+      ]
+    }
+  ]
+}

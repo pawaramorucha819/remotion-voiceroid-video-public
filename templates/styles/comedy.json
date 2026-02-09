@@ -1,0 +1,32 @@
+{
+  "name": "コメディ",
+  "description": "明るく楽しいコメディ動画向けのスタイル",
+  "style": {
+    "backgroundColor": "#FFF8E7",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 80,
+      "maxWidth": "90%",
+      "backgroundColor": "rgba(255, 255, 255, 0.95)",
+      "paddingVertical": 16,
+      "paddingHorizontal": 36,
+      "borderRadius": 20,
+      "fontFamily": "'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif",
+      "fontSize": 42,
+      "textColor": "#333333",
+      "lineHeight": 1.3,
+      "showSpeakerName": true,
+      "speakerFontSize": 28,
+      "speakerMarginBottom": 8
+    }
+  },
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 2
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 3,
+    "text": "また見てね！"
+  }
+}

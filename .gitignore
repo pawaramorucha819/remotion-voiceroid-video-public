@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Output
+out/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Remotion
+.remotion/
+
+# Claude Code
+.claude/
+
+# Temporary files
+tmp/
+
+# Audio files (too large for git)
+*.wav
+public/audio/**/*.txt
+
+# Keep directory structure
+!public/audio/.gitkeep
+!public/audio/**/.gitkeep

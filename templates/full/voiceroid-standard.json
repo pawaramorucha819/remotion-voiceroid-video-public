@@ -1,0 +1,172 @@
+{
+  "name": "VOICEROID標準",
+  "description": "琴葉姉妹を使った標準的な解説動画テンプレート",
+  "meta": {
+    "episodeId": "{{episodeId}}",
+    "title": "{{title}}"
+  },
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "style": {
+    "backgroundColor": "#1a1a2e",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 100,
+      "maxWidth": "80%",
+      "backgroundColor": "rgba(0, 0, 0, 0.75)",
+      "paddingVertical": 20,
+      "paddingHorizontal": 40,
+      "borderRadius": 12,
+      "fontFamily": "'Noto Sans JP', sans-serif",
+      "fontSize": 40,
+      "textColor": "#FFFFFF",
+      "lineHeight": 1.4,
+      "showSpeakerName": true,
+      "speakerFontSize": 28,
+      "speakerMarginBottom": 10
+    }
+  },
+  "characters": [
+    {
+      "id": "aoi",
+      "displayName": "琴葉葵",
+      "assets": {
+        "base": "/characters/aoi/base.png",
+        "eyes": {
+          "open": "/characters/aoi/eyes_open.png",
+          "blink": "/characters/aoi/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/aoi/mouth_close.png",
+          "open": "/characters/aoi/mouth_open.png"
+        }
+      },
+      "layout": {
+        "anchor": "bottomLeft",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "smoothingFrames": 8
+        }
+      }
+    },
+    {
+      "id": "akane",
+      "displayName": "琴葉茜",
+      "assets": {
+        "base": "/characters/akane/base.png",
+        "eyes": {
+          "open": "/characters/akane/eyes_open.png",
+          "blink": "/characters/akane/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/akane/mouth_close.png",
+          "open": "/characters/akane/mouth_open.png"
+        }
+      },
+      "layout": {
+        "anchor": "bottomRight",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "smoothingFrames": 8
+        }
+      }
+    }
+  ],
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 4,
+    "text": "チャンネル登録・高評価よろしくお願いします！"
+  },
+  "animations": [
+    {
+      "id": "aoi-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "aoi"
+      },
+      "timing": {
+        "startLineId": "001",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": -600,
+          "to": 140,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    },
+    {
+      "id": "akane-slide-in",
+      "target": {
+        "type": "character",
+        "characterId": "akane"
+      },
+      "timing": {
+        "startLineId": "002",
+        "durationInSeconds": 0.5
+      },
+      "properties": [
+        {
+          "property": "x",
+          "from": 600,
+          "to": -140,
+          "easing": "spring",
+          "springConfig": {
+            "damping": 80,
+            "stiffness": 150
+          }
+        },
+        {
+          "property": "opacity",
+          "from": 0,
+          "to": 1,
+          "easing": "easeOut"
+        }
+      ]
+    }
+  ],
+  "lines": []
+}

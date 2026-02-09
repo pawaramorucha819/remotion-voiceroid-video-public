@@ -1,0 +1,33 @@
+{
+  "name": "ライトポップ",
+  "description": "明るい背景にラノベPOPフォントを使った掛け合い動画向けスタイル",
+  "style": {
+    "backgroundColor": "#fff4db",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 0,
+      "paddingTop": 0,
+      "maxWidth": "80%",
+      "backgroundColor": "rgba(0, 0, 0, 0.7)",
+      "paddingVertical": 20,
+      "paddingHorizontal": 20,
+      "borderRadius": 50,
+      "fontFamily": "'ラノベPOP v2', sans-serif",
+      "fontSize": 44,
+      "textColor": "#FFFFFF",
+      "lineHeight": 1.4,
+      "showSpeakerName": true,
+      "speakerFontSize": 24,
+      "speakerMarginBottom": 10
+    }
+  },
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 3,
+    "text": "チャンネル登録・高評価よろしくお願いします！"
+  }
+}

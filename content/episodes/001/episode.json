@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "episodeId": "001",
+    "title": "AIエージェント分業の基本"
+  },
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "style": {
+    "backgroundColor": "#1a1a2e",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 100,
+      "maxWidth": "80%",
+      "backgroundColor": "rgba(0, 0, 0, 0.7)",
+      "paddingVertical": 20,
+      "paddingHorizontal": 40,
+      "borderRadius": 10,
+      "fontFamily": "'Noto Sans JP', sans-serif",
+      "fontSize": 36,
+      "textColor": "#FFFFFF",
+      "lineHeight": 1.4,
+      "showSpeakerName": true,
+      "speakerFontSize": 24,
+      "speakerMarginBottom": 10
+    }
+  },
+  "lines": [
+    {
+      "id": "001",
+      "speaker": "aoi",
+      "text": "今日はAIエージェントを分業させると何が嬉しいかを解説します。",
+      "audio": "/audio/001/001_aoi_001.wav",
+      "durationInSeconds": 5.2
+    },
+    {
+      "id": "002",
+      "speaker": "akane",
+      "text": "結論から言うと、品質とスピードが両立しやすくなるんや！",
+      "audio": "/audio/001/001_akane_002.wav",
+      "durationInSeconds": 4.5
+    },
+    {
+      "id": "003",
+      "speaker": "aoi",
+      "text": "まず、分業の一番のメリットは専門性を活かせることですね。",
+      "audio": "/audio/001/001_aoi_003.wav",
+      "durationInSeconds": 4.7
+    },
+    {
+      "id": "004",
+      "speaker": "akane",
+      "text": "そうそう！一人で全部やろうとすると中途半端になりがちやけど、得意分野に集中できるんや。",
+      "audio": "/audio/001/001_akane_004.wav",
+      "durationInSeconds": 7.2
+    },
+    {
+      "id": "005",
+      "speaker": "aoi",
+      "text": "例えば、リサーチ担当、執筆担当、レビュー担当と分けると、それぞれが深掘りできます。",
+      "audio": "/audio/001/001_aoi_005.wav",
+      "durationInSeconds": 6.8
+    },
+    {
+      "id": "006",
+      "speaker": "akane",
+      "text": "しかも並列で動けるから、時間も短縮できるで！",
+      "audio": "/audio/001/001_akane_006.wav",
+      "durationInSeconds": 3.7
+    },
+    {
+      "id": "007",
+      "speaker": "aoi",
+      "text": "実践する際のポイントは、役割を明確に定義することです。",
+      "audio": "/audio/001/001_aoi_007.wav",
+      "durationInSeconds": 4.5
+    },
+    {
+      "id": "008",
+      "speaker": "akane",
+      "text": "あいまいやと、どっちがやるんか分からへんくなるからな。",
+      "audio": "/audio/001/001_akane_008.wav",
+      "durationInSeconds": 4.5
+    },
+    {
+      "id": "009",
+      "speaker": "aoi",
+      "text": "あとは、エージェント間の情報共有の仕組みも大切ですね。",
+      "audio": "/audio/001/001_aoi_009.wav",
+      "durationInSeconds": 4.5
+    },
+    {
+      "id": "010",
+      "speaker": "akane",
+      "text": "JSONとかMarkdownでやり取りするのがおすすめやで！",
+      "audio": "/audio/001/001_akane_010.wav",
+      "durationInSeconds": 5
+    },
+    {
+      "id": "011",
+      "speaker": "aoi",
+      "text": "今日のまとめです。AIエージェントを分業させると、品質向上と効率化が同時に実現できます。",
+      "audio": "/audio/001/001_aoi_011.wav",
+      "durationInSeconds": 7.3
+    },
+    {
+      "id": "012",
+      "speaker": "akane",
+      "text": "みんなもぜひ試してみてな！",
+      "audio": "/audio/001/001_akane_012.wav",
+      "durationInSeconds": 2.2
+    }
+  ]
+}

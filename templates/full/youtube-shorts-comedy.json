@@ -1,0 +1,182 @@
+{
+  "name": "YouTubeショート・コント",
+  "description": "YouTube Shorts向け縦型動画テンプレート。字幕なし、キャラクター常時表示、コント・寸劇向け",
+  "meta": {
+    "episodeId": "{{episodeId}}",
+    "title": "{{title}}"
+  },
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "transitions": {
+    "defaultLine": {
+      "type": "none",
+      "durationSeconds": 0.1
+    }
+  },
+  "style": {
+    "backgroundColor": "#fff4db",
+    "characterIdleOpacity": 1,
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 50,
+      "maxWidth": "90%",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "paddingVertical": 0,
+      "paddingHorizontal": 0,
+      "borderRadius": 0,
+      "fontFamily": "'ラノベPOP v2', sans-serif",
+      "fontSize": 10,
+      "textColor": "rgba(0, 0, 0, 0)",
+      "lineHeight": 1,
+      "showSpeakerName": false,
+      "speakerFontSize": 10
+    }
+  },
+  "characters": [
+    {
+      "id": "aoi",
+      "displayName": "琴葉葵",
+      "assets": {
+        "base": "/characters/aoi/base.png",
+        "eyes": {
+          "open": "/characters/aoi/eyes_open.png",
+          "half": "/characters/aoi/eyes_half.png",
+          "blink": "/characters/aoi/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/aoi/mouth_close.png",
+          "small": "/characters/aoi/mouth_small.png",
+          "open": "/characters/aoi/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/aoi/happy_eyes_open.png",
+              "blink": "/characters/aoi/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/aoi/happy_mouth_close.png",
+              "open": "/characters/aoi/happy_mouth_open.png"
+            }
+          },
+          "thinking": {
+            "eyes": {
+              "open": "/characters/aoi/thinking_eyes_open.png",
+              "blink": "/characters/aoi/thinking_eyes_blink.png"
+            }
+          },
+          "surprised": {
+            "eyes": {
+              "open": "/characters/aoi/surprised_eyes_open.png",
+              "blink": "/characters/aoi/surprised_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomLeft",
+        "x": -150,
+        "y": -400,
+        "scale": 3.5,
+        "zIndex": 6
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2,
+          "intervalMaxSec": 5,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1,
+          "openThreshold": 0.5,
+          "smallThreshold": 0.2,
+          "smoothingFrames": 6
+        }
+      }
+    },
+    {
+      "id": "akane",
+      "displayName": "琴葉茜",
+      "assets": {
+        "base": "/characters/akane/base.png",
+        "eyes": {
+          "open": "/characters/akane/eyes_open.png",
+          "half": "/characters/akane/eyes_half.png",
+          "blink": "/characters/akane/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/akane/mouth_close.png",
+          "small": "/characters/akane/mouth_small.png",
+          "open": "/characters/akane/mouth_open.png"
+        },
+        "expressions": {
+          "happy": {
+            "eyes": {
+              "open": "/characters/akane/happy_eyes_open.png",
+              "blink": "/characters/akane/happy_eyes_blink.png"
+            },
+            "mouth": {
+              "close": "/characters/akane/happy_mouth_close.png",
+              "open": "/characters/akane/happy_mouth_open.png"
+            }
+          },
+          "smug": {
+            "eyes": {
+              "open": "/characters/akane/smug_eyes_open.png",
+              "blink": "/characters/akane/smug_eyes_blink.png"
+            }
+          },
+          "thinking": {
+            "eyes": {
+              "open": "/characters/akane/thinking_eyes_open.png",
+              "blink": "/characters/akane/thinking_eyes_blink.png"
+            }
+          },
+          "surprised": {
+            "eyes": {
+              "open": "/characters/akane/surprised_eyes_open.png",
+              "blink": "/characters/akane/surprised_eyes_blink.png"
+            }
+          }
+        }
+      },
+      "layout": {
+        "anchor": "bottomRight",
+        "x": -150,
+        "y": -400,
+        "scale": 3.5,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2,
+          "intervalMaxSec": 5,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1,
+          "openThreshold": 0.5,
+          "smallThreshold": 0.2,
+          "smoothingFrames": 6
+        }
+      }
+    }
+  ],
+  "animations": [],
+  "titleScreen": {
+    "enabled": false
+  },
+  "ending": {
+    "enabled": false
+  },
+  "lines": []
+}

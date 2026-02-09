@@ -1,0 +1,32 @@
+{
+  "name": "テクノロジーチャンネル",
+  "description": "技術解説動画向けのダークテーマ（コード風フォント）",
+  "style": {
+    "backgroundColor": "#0d1117",
+    "subtitle": {
+      "position": "bottom",
+      "paddingBottom": 100,
+      "maxWidth": "85%",
+      "backgroundColor": "rgba(22, 27, 34, 0.9)",
+      "paddingVertical": 24,
+      "paddingHorizontal": 48,
+      "borderRadius": 12,
+      "fontFamily": "'M PLUS 1 Code', 'Noto Sans JP', monospace",
+      "fontSize": 38,
+      "textColor": "#E6EDF3",
+      "lineHeight": 1.5,
+      "showSpeakerName": true,
+      "speakerFontSize": 26,
+      "speakerMarginBottom": 12
+    }
+  },
+  "titleScreen": {
+    "enabled": true,
+    "durationInSeconds": 3
+  },
+  "ending": {
+    "enabled": true,
+    "durationInSeconds": 4,
+    "text": "チャンネル登録・高評価よろしくお願いします！"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "葵＆茜",
+  "description": "琴葉姉妹のデフォルト設定（左に葵、右に茜）",
+  "characters": [
+    {
+      "id": "aoi",
+      "displayName": "琴葉葵",
+      "assets": {
+        "base": "/characters/aoi/base.png",
+        "eyes": {
+          "open": "/characters/aoi/eyes_open.png",
+          "blink": "/characters/aoi/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/aoi/mouth_close.png",
+          "open": "/characters/aoi/mouth_open.png"
+        }
+      },
+      "layout": {
+        "anchor": "bottomLeft",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1.0,
+          "smoothingFrames": 8
+        }
+      }
+    },
+    {
+      "id": "akane",
+      "displayName": "琴葉茜",
+      "assets": {
+        "base": "/characters/akane/base.png",
+        "eyes": {
+          "open": "/characters/akane/eyes_open.png",
+          "blink": "/characters/akane/eyes_blink.png"
+        },
+        "mouth": {
+          "close": "/characters/akane/mouth_close.png",
+          "open": "/characters/akane/mouth_open.png"
+        }
+      },
+      "layout": {
+        "anchor": "bottomRight",
+        "x": 140,
+        "y": 50,
+        "scale": 0.9,
+        "zIndex": 5
+      },
+      "defaults": {
+        "expression": "neutral",
+        "blink": {
+          "mode": "auto",
+          "intervalMinSec": 2.0,
+          "intervalMaxSec": 5.0,
+          "blinkDurMs": 150
+        },
+        "lipSync": {
+          "mode": "amplitude",
+          "sensitivity": 1.0,
+          "smoothingFrames": 8
+        }
+      }
+    }
+  ]
+}
