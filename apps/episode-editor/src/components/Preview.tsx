@@ -245,13 +245,13 @@ export function Preview() {
                   {subtitle.showSpeakerName && (
                     <div
                       style={{
-                        color: getSpeakerColor(selectedLine.speaker),
+                        color: getSpeakerColor(selectedLine.speaker, episode.characters),
                         fontSize: subtitle.speakerFontSize,
                         fontWeight: 'bold',
                         marginBottom: subtitle.speakerMarginBottom,
                       }}
                     >
-                      {getSpeakerName(selectedLine.speaker)}
+                      {getSpeakerName(selectedLine.speaker, episode.characters)}
                     </div>
                   )}
                   <div
@@ -362,32 +362,14 @@ function getCharacterPositionStyle(
   }
 }
 
-function getSpeakerName(speaker: string): string {
-  const names: Record<string, string> = {
-    aoi: '琴葉 葵',
-    akane: '琴葉 茜',
-    yukari: '結月ゆかり',
-    zundamon: 'ずんだもん',
-    metan: '四国めたん',
-    tsumugi: '春日部つむぎ',
-    ankomon: 'あんこもん',
-    zunko: '東北ずん子',
-  }
-  return names[speaker] || speaker
+function getSpeakerName(speaker: string, characters?: { id: string; displayName: string }[]): string {
+  const character = characters?.find(c => c.id === speaker)
+  return character?.displayName || speaker
 }
 
-function getSpeakerColor(speaker: string): string {
-  const colors: Record<string, string> = {
-    aoi: '#4A90D9',
-    akane: '#D94A4A',
-    yukari: '#E8A0C8',
-    zundamon: '#7ED957',
-    metan: '#E85DA8',
-    tsumugi: '#F5A623',
-    ankomon: '#8B4513',
-    zunko: '#7ED957',
-  }
-  return colors[speaker] || '#FFFFFF'
+function getSpeakerColor(speaker: string, characters?: { id: string; color?: string }[]): string {
+  const character = characters?.find(c => c.id === speaker)
+  return character?.color || '#FFFFFF'
 }
 
 function getSelectionLabel(selection: { type: string; id?: string; index?: number }): string {

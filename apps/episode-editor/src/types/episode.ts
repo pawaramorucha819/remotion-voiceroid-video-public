@@ -234,6 +234,7 @@ export const CharacterDefaultsSchema = z.object({
 export const CharacterSchema = z.object({
   id: z.string().min(1),
   displayName: z.string(),
+  color: z.string().optional(),
   assets: CharacterAssetsSchema,
   layout: CharacterLayoutSchema.default({}),
   defaults: CharacterDefaultsSchema.default({}),

@@ -18,32 +18,6 @@ import { useAnimations, filterAnimationsByTarget, AnimationContext, LineFrame } 
 import { BgmPlayer } from "./components/BgmPlayer";
 import { SoundEffectPlayer } from "./components/SoundEffectPlayer";
 
-const SPEAKER_COLORS: Record<string, string> = {
-  // AI.VOICE2系
-  aoi: "#4A90D9",
-  akane: "#D94A4A",
-  yukari: "#E8A0C8",
-  // VOICEBOX系
-  zundamon: "#7ED957",
-  metan: "#E85DA8",
-  tsumugi: "#F5A623",
-  ankomon: "#8B4513",
-  zunko: "#7ED957",
-};
-
-const SPEAKER_NAMES: Record<string, string> = {
-  // AI.VOICE2系
-  aoi: "琴葉 葵",
-  akane: "琴葉 茜",
-  yukari: "結月ゆかり",
-  // VOICEBOX系
-  zundamon: "ずんだもん",
-  metan: "四国めたん",
-  tsumugi: "春日部つむぎ",
-  ankomon: "あんこもん",
-  zunko: "東北ずん子",
-};
-
 // タイトル画面コンポーネント（トランジション対応）
 interface TitleScreenProps {
   title: string;
@@ -390,6 +364,7 @@ const LineImageWithSegments: React.FC<LineImageWithSegmentsProps> = ({ line, fps
 // 字幕コンポーネント
 interface SubtitleProps {
   line: Line;
+  characters?: Character[];
   config?: SubtitleConfig;
   transitionIn?: Transition;
   transitionOut?: Transition;
@@ -416,7 +391,7 @@ const DEFAULT_SUBTITLE_CONFIG: Required<SubtitleConfig> = {
   speakerMarginBottom: 10,
 };
 
-const Subtitle: React.FC<SubtitleProps> = ({ line, config, transitionIn, transitionOut, durationInFrames, fps }) => {
+const Subtitle: React.FC<SubtitleProps> = ({ line, characters, config, transitionIn, transitionOut, durationInFrames, fps }) => {
   const frame = useCurrentFrame();
 
   // 設定をマージ（デフォルト値と渡された設定）
@@ -514,18 +489,23 @@ const Subtitle: React.FC<SubtitleProps> = ({ line, config, transitionIn, transit
           opacity: defaultOpacity,
         }}
       >
-        {c.showSpeakerName && (
-          <div
-            style={{
-              color: SPEAKER_COLORS[line.speaker] || c.textColor,
-              fontSize: c.speakerFontSize,
-              fontWeight: "bold",
-              marginBottom: c.speakerMarginBottom,
-            }}
-          >
-            {SPEAKER_NAMES[line.speaker] || line.speaker}
-          </div>
-        )}
+        {c.showSpeakerName && (() => {
+          const character = characters?.find(ch => ch.id === line.speaker);
+          const speakerName = character?.displayName || line.speaker;
+          const speakerColor = character?.color || c.textColor;
+          return (
+            <div
+              style={{
+                color: speakerColor,
+                fontSize: c.speakerFontSize,
+                fontWeight: "bold",
+                marginBottom: c.speakerMarginBottom,
+              }}
+            >
+              {speakerName}
+            </div>
+          );
+        })()}
         <div
           style={{
             color: c.textColor,
@@ -940,6 +920,7 @@ export const EpisodeVideo: React.FC<EpisodeProps> = ({
             {/* 字幕 */}
             <Subtitle
               line={line}
+              characters={characters}
               config={subtitleConfig}
               transitionIn={lineTransitionIn}
               transitionOut={lineTransitionOut}

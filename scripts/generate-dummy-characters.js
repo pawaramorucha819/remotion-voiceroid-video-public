@@ -502,4 +502,10 @@ generateCharacter('akane', themes.akane);
 console.log('\n=== aoi ===');
 generateCharacter('aoi', themes.aoi, aoiExtra);
 
+console.log('\n=== speaker_a (blue) ===');
+generateCharacter('speaker_a', themes.aoi, aoiExtra);
+
+console.log('\n=== speaker_b (red) ===');
+generateCharacter('speaker_b', themes.akane);
+
 console.log('\nDone!');

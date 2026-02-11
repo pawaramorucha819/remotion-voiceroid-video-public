@@ -5,6 +5,7 @@
     {
       "id": "zundamon",
       "displayName": "ずんだもん",
+      "color": "#7BC67E",
       "assets": {
         "base": "/characters/zundamon/base.png",
         "eyes": {
@@ -41,6 +42,7 @@
     {
       "id": "metan",
       "displayName": "四国めたん",
+      "color": "#E85298",
       "assets": {
         "base": "/characters/metan/base.png",
         "eyes": {

@@ -1172,7 +1172,6 @@ function getWavDuration(filePath: string): number | null
 |-------|-------------|--------|-------|-------|
 | AI.VOICE2 | 琴葉 葵 | `aoi` | 琴葉 葵 | #4A90D9 (青) |
 | AI.VOICE2 | 琴葉 茜 | `akane` | 琴葉 茜 | #D94A4A (赤) |
-| AI.VOICE2 | 結月ゆかり | `yukari` | 結月ゆかり | #E8A0C8 (ピンク) |
 | VOICEBOX | ずんだもん | `zundamon` | ずんだもん | #7ED957 (緑) |
 | VOICEBOX | 四国めたん | `metan` | 四国めたん | #E85DA8 (ピンク) |
 | VOICEBOX | 春日部つむぎ | `tsumugi` | 春日部つむぎ | #F5A623 (オレンジ) |
@@ -1185,7 +1184,6 @@ function getWavDuration(filePath: string): number | null
 |-----|---------|
 | `葵` / `aoi` / `琴葉葵` / `琴葉 葵` | `aoi` |
 | `茜` / `akane` / `琴葉茜` / `琴葉 茜` | `akane` |
-| `ゆかり` / `yukari` / `結月ゆかり` | `yukari` |
 | `ずんだもん` / `zundamon` | `zundamon` |
 | `四国めたん` / `metan` | `metan` |
 | `春日部つむぎ` / `tsumugi` | `tsumugi` |

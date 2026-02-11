@@ -23,7 +23,6 @@ export type SpeakerId =
   // AI.VOICE2系
   | "aoi"
   | "akane"
-  | "yukari"
   // VOICEBOX系
   | "zundamon"
   | "metan"

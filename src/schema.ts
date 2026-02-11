@@ -227,6 +227,7 @@ export const CharacterDefaultsSchema = z.object({
 export const CharacterSchema = z.object({
   id: z.string().min(1).describe("キャラクターID（speaker と一致させる）"),
   displayName: z.string().describe("表示名"),
+  color: z.string().optional().describe("話者の表示色（CSS色指定、字幕の話者名に使用）"),
   assets: CharacterAssetsSchema.describe("アセット定義"),
   layout: CharacterLayoutSchema.default({}).describe("レイアウト設定"),
   defaults: CharacterDefaultsSchema.default({}).describe("デフォルト設定"),

@@ -133,7 +133,7 @@ export function LineInspector({ lineId }: LineInspectorProps) {
           label="話者"
           value={line.speaker}
           onChange={(value) => handleUpdate({ speaker: value })}
-          placeholder="aoi"
+          placeholder="speaker_a"
         />
         <TextField
           label="テキスト"

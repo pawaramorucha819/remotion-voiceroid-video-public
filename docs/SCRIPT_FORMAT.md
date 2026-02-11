@@ -501,7 +501,6 @@ script.mdのアニメーション記述は、以下のルールでepisode.json�
 |--------|--------|--------|--------|
 | 葵 / aoi / 琴葉葵 | aoi | 琴葉 葵 | 青 |
 | 茜 / akane / 琴葉茜 | akane | 琴葉 茜 | 赤 |
-| ゆかり / yukari / 結月ゆかり | yukari | 結月ゆかり | ピンク |
 | ずんだもん / zundamon | zundamon | ずんだもん | 緑 |
 | めたん / metan / 四国めたん | metan | 四国めたん | ピンク |
 | つむぎ / tsumugi / 春日部つむぎ | tsumugi | 春日部つむぎ | オレンジ |

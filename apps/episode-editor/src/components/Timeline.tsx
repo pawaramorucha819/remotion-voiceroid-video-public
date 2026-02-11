@@ -2,13 +2,9 @@ import { useMemo } from 'react'
 import { useEpisodeStore } from '../store/episodeStore'
 import { useAudioPlayer } from '../hooks/useAudioPlayer'
 
-const SPEAKER_COLORS: Record<string, string> = {
-  aoi: '#4A90D9',
-  akane: '#D94A4A',
-  yukari: '#E8A0C8',
-  zundamon: '#7ED957',
-  metan: '#E85DA8',
-  tsumugi: '#F5A623',
+function getSpeakerColor(speaker: string, characters?: { id: string; color?: string }[]): string {
+  const character = characters?.find(c => c.id === speaker)
+  return character?.color || '#888888'
 }
 
 export function Timeline() {
@@ -106,7 +102,7 @@ export function Timeline() {
             {lines.map(({ line, start, end, pauseAfter }) => {
               const isSelected = selection?.type === 'line' && selection.id === line.id
               const isPlaying = audioState.currentLineId === line.id
-              const color = SPEAKER_COLORS[line.speaker] || '#888888'
+              const color = getSpeakerColor(line.speaker, episode.characters)
 
               return (
                 <div key={line.id}>

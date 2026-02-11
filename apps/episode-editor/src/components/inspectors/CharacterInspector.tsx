@@ -60,13 +60,19 @@ export function CharacterInspector({ characterId }: CharacterInspectorProps) {
           label="ID"
           value={character.id}
           onChange={handleIdChange}
-          placeholder="aoi"
+          placeholder="speaker_a"
         />
         <TextField
           label="表示名"
           value={character.displayName}
           onChange={(value) => handleUpdate({ displayName: value })}
-          placeholder="琴葉葵"
+          placeholder="話者A"
+        />
+        <TextField
+          label="表示色"
+          value={character.color || ''}
+          onChange={(value) => handleUpdate({ color: value || undefined })}
+          placeholder="#4A90D9"
         />
       </Section>
 
@@ -118,7 +124,7 @@ export function CharacterInspector({ characterId }: CharacterInspectorProps) {
           value={character.assets.base}
           onChange={(value) => handleAssetsUpdate('base', '', value)}
           accept="image/*"
-          placeholder="/characters/aoi/base.png"
+          placeholder="/characters/speaker_a/base.png"
         />
       </Section>
 

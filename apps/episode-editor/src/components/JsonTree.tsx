@@ -79,11 +79,11 @@ function generateLineId(existingIds: string[]): string {
   return String(maxNum + 1).padStart(3, '0')
 }
 
-function createDefaultLine(episode: { lines: Line[] }): Line {
+function createDefaultLine(episode: { lines: Line[]; characters?: Character[] }): Line {
   const newId = generateLineId(episode.lines.map(l => l.id))
   return {
     id: newId,
-    speaker: 'aoi',
+    speaker: episode.characters?.[0]?.id || 'speaker_a',
     text: '新しいセリフ',
     audio: `/audio/${newId}.wav`,
     durationInSeconds: 2,

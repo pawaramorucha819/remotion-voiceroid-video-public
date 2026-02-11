@@ -14,12 +14,63 @@ const defaultProps: EpisodeProps = {
     width: 1920,
     height: 1080,
   },
+  characters: [
+    {
+      id: "speaker_a",
+      displayName: "話者A",
+      color: "#4A90D9",
+      assets: {
+        base: "/characters/speaker_a/base.png",
+        eyes: {
+          open: "/characters/speaker_a/eyes_open.png",
+          blink: "/characters/speaker_a/eyes_blink.png",
+        },
+        mouth: {
+          close: "/characters/speaker_a/mouth_close.png",
+          open: "/characters/speaker_a/mouth_open.png",
+        },
+      },
+      layout: { anchor: "bottomLeft", x: 140, y: 50, scale: 0.9, zIndex: 5 },
+      defaults: {
+        expression: "neutral",
+        blink: { mode: "auto" },
+        lipSync: { mode: "amplitude" },
+      },
+    },
+    {
+      id: "speaker_b",
+      displayName: "話者B",
+      color: "#D94A4A",
+      assets: {
+        base: "/characters/speaker_b/base.png",
+        eyes: {
+          open: "/characters/speaker_b/eyes_open.png",
+          blink: "/characters/speaker_b/eyes_blink.png",
+        },
+        mouth: {
+          close: "/characters/speaker_b/mouth_close.png",
+          open: "/characters/speaker_b/mouth_open.png",
+        },
+      },
+      layout: { anchor: "bottomRight", x: 140, y: 50, scale: 0.9, zIndex: 5 },
+      defaults: {
+        expression: "neutral",
+        blink: { mode: "auto" },
+        lipSync: { mode: "amplitude" },
+      },
+    },
+  ],
   lines: [
     {
       id: "001",
-      speaker: "aoi",
+      speaker: "speaker_a",
       text: "サンプルテキストです。",
-      audio: "/audio/001/001_aoi_001.wav",
+      durationInSeconds: 3.0,
+    },
+    {
+      id: "002",
+      speaker: "speaker_b",
+      text: "テスト動作確認用のセリフです。",
       durationInSeconds: 3.0,
     },
   ],

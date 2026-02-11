@@ -27,14 +27,12 @@ const CHARACTER_TO_ID: Record<string, string> = {
   // AI.VOICE2系
   "琴葉 葵": "aoi",
   "琴葉 茜": "akane",
-  "結月ゆかり": "yukari",
   琴葉葵: "aoi",
   琴葉茜: "akane",
   葵: "aoi",
   茜: "akane",
   aoi: "aoi",
   akane: "akane",
-  yukari: "yukari",
   // VOICEBOX系
   ずんだもん: "zundamon",
   四国めたん: "metan",
@@ -52,8 +50,6 @@ const CHARACTER_TO_ID: Record<string, string> = {
 const SPEAKER_MAP: Record<string, string> = {
   葵: "aoi",
   茜: "akane",
-  ゆかり: "yukari",
-  結月ゆかり: "yukari",
   ずんだもん: "zundamon",
   四国めたん: "metan",
   春日部つむぎ: "tsumugi",
@@ -61,7 +57,6 @@ const SPEAKER_MAP: Record<string, string> = {
   ずんこ: "zunko",
   aoi: "aoi",
   akane: "akane",
-  yukari: "yukari",
   zundamon: "zundamon",
   metan: "metan",
   tsumugi: "tsumugi",

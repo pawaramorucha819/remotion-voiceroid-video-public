@@ -46,6 +46,7 @@
     {
       "id": "aoi",
       "displayName": "琴葉葵",
+      "color": "#4A90D9",
       "assets": {
         "base": "/characters/aoi/base.png",
         "eyes": {
@@ -104,6 +105,7 @@
     {
       "id": "akane",
       "displayName": "琴葉茜",
+      "color": "#D94A4A",
       "assets": {
         "base": "/characters/akane/base.png",
         "eyes": {
