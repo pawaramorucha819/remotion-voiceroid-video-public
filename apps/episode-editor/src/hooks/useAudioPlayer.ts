@@ -53,9 +53,9 @@ export function useAudioPlayer(): [AudioPlayerState, AudioPlayerActions] {
     let currentTime = titleDuration
     const lines = episode.lines.map((line) => {
       const start = currentTime
-      const end = start + line.durationInSeconds
+      const end = start + (line.durationInSeconds ?? 2)
       currentTime = end + (line.pauseAfter || 0)
-      return { lineId: line.id, audio: line.audio, start, end }
+      return { lineId: line.id, audio: line.audio || '', start, end }
     })
 
     return { titleDuration, lines, totalDuration: currentTime + endingDuration }
@@ -95,7 +95,7 @@ export function useAudioPlayer(): [AudioPlayerState, AudioPlayerActions] {
   // 単一セリフを再生
   const playLine = useCallback(async (lineId: string) => {
     const line = episode?.lines.find(l => l.id === lineId)
-    if (!line) return
+    if (!line || !line.audio) return
 
     setState(prev => ({
       ...prev,
@@ -142,7 +142,9 @@ export function useAudioPlayer(): [AudioPlayerState, AudioPlayerActions] {
         }))
 
         try {
-          await playWithAudioElement(line.audio)
+          if (line.audio) {
+            await playWithAudioElement(line.audio)
+          }
         } catch (err) {
           console.error('Playback error:', err)
         }

@@ -186,7 +186,7 @@ export function LineInspector({ lineId }: LineInspectorProps) {
                 handleUpdate({ subtitleSegments: newSegments })
               }}
               min={0}
-              max={line.durationInSeconds}
+              max={line.durationInSeconds ?? 2}
               step={0.1}
             />
           </div>
@@ -205,14 +205,14 @@ export function LineInspector({ lineId }: LineInspectorProps) {
       <Section title="音声">
         <FileField
           label="音声ファイル"
-          value={line.audio}
-          onChange={(value) => handleUpdate({ audio: value })}
+          value={line.audio || ''}
+          onChange={(value) => handleUpdate({ audio: value || undefined })}
           accept="audio/*"
           placeholder="/audio/001/xxx.wav"
         />
         <NumberField
           label="長さ (秒)"
-          value={line.durationInSeconds}
+          value={line.durationInSeconds ?? 2}
           onChange={(value) => handleUpdate({ durationInSeconds: value })}
           min={0}
           max={300}
@@ -341,7 +341,7 @@ export function LineInspector({ lineId }: LineInspectorProps) {
                 handleUpdate({ imageSegments: newSegments })
               }}
               min={0}
-              max={line.durationInSeconds}
+              max={line.durationInSeconds ?? 2}
               step={0.1}
             />
             <SelectField

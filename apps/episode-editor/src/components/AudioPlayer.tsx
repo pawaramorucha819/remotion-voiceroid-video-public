@@ -21,7 +21,7 @@ export function AudioPlayer() {
       : 0
     let currentTime = titleDuration
     for (const line of episode.lines) {
-      currentTime += line.durationInSeconds + (line.pauseAfter || 0)
+      currentTime += (line.durationInSeconds ?? 2) + (line.pauseAfter || 0)
     }
     return currentTime + endingDuration
   }, [episode])

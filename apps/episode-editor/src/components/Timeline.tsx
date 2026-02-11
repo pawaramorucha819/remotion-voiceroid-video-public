@@ -25,7 +25,7 @@ export function Timeline() {
     let currentTime = titleDuration
     const lines = episode.lines.map((line) => {
       const start = currentTime
-      const end = start + line.durationInSeconds
+      const end = start + (line.durationInSeconds ?? 2)
       currentTime = end + (line.pauseAfter || 0)
       return {
         line,
