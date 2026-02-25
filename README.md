@@ -66,6 +66,7 @@ pawaramorucha@gmail.com
 | [SCRIPT_FORMAT.md](./docs/SCRIPT_FORMAT.md) | 台本（script.md）の形式定義。ChatGPTでepisode.jsonに変換する際に参照 |
 | [sample_script.md](./docs/sample_script.md) | script.mdのサンプルファイル |
 | [SPECIFICATION.md](./docs/SPECIFICATION.md) | システム全体の詳細仕様書 |
+| [ARCHITECTURE.md](./docs/ARCHITECTURE.md) | コード設計ドキュメント（内部アーキテクチャ、設計パターン） |
 
 ## セットアップ
 
